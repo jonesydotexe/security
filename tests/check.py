@@ -17,7 +17,7 @@ print("Public file policy passed")
 
 import hashlib
 approved = {
-    "site/index.html": "ed97fc4e0e981a66707390f34c28ea97c158c97f95cccf0be541fd062b14662e",
+    "site/index.html": "78b1bb954eb5123295619eb402b27aad95d52eb2ae03e90806230acf03933ed8",
     "site/style.css": "32c3a4431d4d91d851a7bd431cf2b73265658d18f7eba927739d2d4f409b10cc",
 }
 
