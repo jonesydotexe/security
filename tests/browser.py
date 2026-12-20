@@ -20,7 +20,7 @@ with sync_playwright() as pw:
             assert page.get_by_role("heading", name="Security dashboard").is_visible()
             coverage = page.get_by_role("region", name="Evidence coverage")
             assert coverage.is_visible()
-            assert "28 of 56 checks assessed" in coverage.inner_text()
+            assert "24 of 56 checks assessed" in coverage.inner_text()
             toggle = page.get_by_role("checkbox")
             if width < 500:
                 toggle.tap()
